@@ -179,12 +179,12 @@ export function BuyerScaleupFigure() {
           Superdiligence (1B, ~40 work-years, a full career).
         </span>
         <svg viewBox="0 0 840 368" className="block h-auto w-full select-none" aria-hidden="true">
-          {/* Wide plot box: x=78..824 (width 746), y=34..328 (height 294, 6 OOMs = 49px/OOM) */}
+          {/* Plot box ends cleanly right after 2029 (x=78..650, width 572), zero dead grid space on the right */}
           {/* Y levels: 1B=34, 100M=83, 10M=132, 1M=181, 100k=230, 10k=279, 1k=328 */}
           <rect
             x="78"
             y="34"
-            width="746"
+            width="572"
             height="294"
             fill="#1a1a1a"
             fillOpacity="0.018"
@@ -198,7 +198,7 @@ export function BuyerScaleupFigure() {
               key={yPos}
               x1="78"
               y1={yPos}
-              x2="824"
+              x2="650"
               y2={yPos}
               stroke="#1a1a1a"
               strokeOpacity="0.09"
@@ -206,41 +206,41 @@ export function BuyerScaleupFigure() {
             />
           ))}
 
-          {/* Axis break // between 1998 (x=114) and 2023 (x=216) at x=164 */}
-          <rect x="160" y="324" width="10" height="8" fill="#f2f0e9" />
+          {/* Axis break // between 1998 (x=114) and 2023 (x=236) at x=174 */}
+          <rect x="170" y="324" width="10" height="8" fill="#f2f0e9" />
           <line
-            x1="158"
+            x1="168"
             y1="333"
-            x2="164"
+            x2="174"
             y2="323"
             stroke="#1a1a1a"
             strokeOpacity="0.5"
             strokeWidth="1.3"
           />
           <line
-            x1="166"
+            x1="176"
             y1="333"
-            x2="172"
+            x2="182"
             y2="323"
             stroke="#1a1a1a"
             strokeOpacity="0.5"
             strokeWidth="1.3"
           />
 
-          <rect x="160" y="30" width="10" height="8" fill="#f2f0e9" />
+          <rect x="170" y="30" width="10" height="8" fill="#f2f0e9" />
           <line
-            x1="158"
+            x1="168"
             y1="39"
-            x2="164"
+            x2="174"
             y2="29"
             stroke="#1a1a1a"
             strokeOpacity="0.5"
             strokeWidth="1.3"
           />
           <line
-            x1="166"
+            x1="176"
             y1="39"
-            x2="172"
+            x2="182"
             y2="29"
             stroke="#1a1a1a"
             strokeOpacity="0.5"
@@ -288,7 +288,7 @@ export function BuyerScaleupFigure() {
             tokens per purchase
           </text>
 
-          {/* X-axis: 1998=114 // 2023=216, 2024=280, 2025=344, 2026=408, 2027=472, 2028=536, 2029=600 */}
+          {/* X-axis: 1998=114 // 2023=236, 2024=302, 2025=368, 2026=434, 2027=500, 2028=566, 2029=632 */}
           <g
             style={{ fontFamily: "var(--font-mono)" }}
             fontSize="11"
@@ -302,46 +302,46 @@ export function BuyerScaleupFigure() {
             <text x="114" y="363" fontSize="9.5" fillOpacity="0.5">
               (Google)
             </text>
-            <text x="216" y="349">
+            <text x="236" y="349">
               2023
             </text>
-            <text x="280" y="349">
+            <text x="302" y="349">
               2024
             </text>
-            <text x="344" y="349">
+            <text x="368" y="349">
               2025
             </text>
-            <text x="408" y="349" fillOpacity="1" fontWeight="700">
+            <text x="434" y="349" fillOpacity="1" fontWeight="700">
               2026
             </text>
-            <text x="472" y="349">
+            <text x="500" y="349">
               2027
             </text>
-            <text x="536" y="349">
+            <text x="566" y="349">
               2028
             </text>
-            <text x="600" y="349" fill="#c03015" fillOpacity="1" fontWeight="700">
+            <text x="632" y="349" fill="#c03015" fillOpacity="1" fontWeight="700">
               2029
             </text>
           </g>
 
-          {/* Series 1: Human search plateau 1998 (114, 320) -> 2023 (216, 285) -> 2024 (280, 279) */}
+          {/* Series 1: Human search plateau 1998 (114, 320) -> 2023 (236, 285) -> 2024 (302, 279) */}
           <path
-            d="M 114 320 C 148 296, 186 286, 280 279"
+            d="M 114 320 C 152 296, 198 286, 302 279"
             fill="none"
             stroke="#1a1a1a"
             strokeOpacity="0.5"
             strokeWidth="2.5"
           />
 
-          {/* Series 2: Observed agents 2024 (280, 279) -> 2026 (408, 181) */}
-          <line x1="280" y1="279" x2="408" y2="181" stroke="#1a1a1a" strokeWidth="2.8" />
+          {/* Series 2: Observed agents 2024 (302, 279) -> 2026 (434, 181) */}
+          <line x1="302" y1="279" x2="434" y2="181" stroke="#1a1a1a" strokeWidth="2.8" />
 
-          {/* Series 3: Trajectory 2026 (408, 181) -> 2029 (600, 34) */}
+          {/* Series 3: Trajectory 2026 (434, 181) -> 2029 (632, 34) */}
           <line
-            x1="408"
+            x1="434"
             y1="181"
-            x2="600"
+            x2="632"
             y2="34"
             stroke="#c03015"
             strokeWidth="2.8"
@@ -350,50 +350,70 @@ export function BuyerScaleupFigure() {
 
           {/* Data dots */}
           <circle cx="114" cy="320" r="4" fill="#1a1a1a" fillOpacity="0.58" />
-          <circle cx="216" cy="285" r="4" fill="#1a1a1a" fillOpacity="0.58" />
-          <circle cx="280" cy="279" r="4.5" fill="#1a1a1a" />
-          <circle cx="344" cy="230" r="4.5" fill="#1a1a1a" />
-          <circle cx="408" cy="181" r="10" fill="#1a1a1a" fillOpacity="0.12" />
-          <circle cx="408" cy="181" r="5.5" fill="#1a1a1a" />
-          <circle cx="472" cy="132" r="4.5" fill="#c03015" />
-          <circle cx="536" cy="83" r="4.5" fill="#c03015" />
-          <circle cx="600" cy="34" r="5.5" fill="#c03015" />
+          <circle cx="236" cy="285" r="4" fill="#1a1a1a" fillOpacity="0.58" />
+          <circle cx="302" cy="279" r="4.5" fill="#1a1a1a" />
+          <circle cx="368" cy="230" r="4.5" fill="#1a1a1a" />
+          <circle cx="434" cy="181" r="10" fill="#1a1a1a" fillOpacity="0.12" />
+          <circle cx="434" cy="181" r="5.5" fill="#1a1a1a" />
+          <circle cx="500" cy="132" r="4.5" fill="#c03015" />
+          <circle cx="566" cy="83" r="4.5" fill="#c03015" />
+          <circle cx="632" cy="34" r="5.5" fill="#c03015" />
 
           {/* CALLOUT 0: Human ceiling above left plateau */}
+          <rect
+            x="94"
+            y="230"
+            width="184"
+            height="36"
+            fill="#faf8f3"
+            stroke="#1a1a1a"
+            strokeOpacity="0.12"
+            strokeWidth="1"
+          />
           <text
-            x="98"
-            y="244"
+            x="102"
+            y="245"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="12"
             fontWeight="600"
             fill="#1a1a1a"
-            fillOpacity="0.82"
+            fillOpacity="0.85"
           >
             Human ceiling (1k–10k)
           </text>
           <text
-            x="98"
+            x="102"
             y="260"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="11"
             fill="#1a1a1a"
-            fillOpacity="0.58"
+            fillOpacity="0.62"
           >
             5 min (&ldquo;Prime&rdquo;) to 1 hr (10 tabs)
           </text>
 
-          {/* STAIRCASE CALLOUT 1: 2024 (280, 279) */}
+          {/* STAIRCASE CALLOUT 1: 2024 (302, 279) */}
           <line
-            x1="286"
+            x1="308"
             y1="282"
-            x2="297"
+            x2="320"
             y2="288"
             stroke="#1a1a1a"
-            strokeOpacity="0.35"
+            strokeOpacity="0.4"
             strokeWidth="1.1"
           />
+          <rect
+            x="320"
+            y="278"
+            width="148"
+            height="36"
+            fill="#faf8f3"
+            stroke="#1a1a1a"
+            strokeOpacity="0.12"
+            strokeWidth="1"
+          />
           <text
-            x="302"
+            x="328"
             y="293"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="12"
@@ -403,28 +423,38 @@ export function BuyerScaleupFigure() {
             10k: Early chat + links
           </text>
           <text
-            x="302"
+            x="328"
             y="308"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="11"
             fill="#1a1a1a"
-            fillOpacity="0.6"
+            fillOpacity="0.65"
           >
             ~50 minutes of reading
           </text>
 
-          {/* STAIRCASE CALLOUT 2: 2025 (344, 230) */}
+          {/* STAIRCASE CALLOUT 2: 2025 (368, 230) */}
           <line
-            x1="350"
+            x1="374"
             y1="233"
-            x2="361"
+            x2="386"
             y2="239"
             stroke="#1a1a1a"
-            strokeOpacity="0.35"
+            strokeOpacity="0.4"
             strokeWidth="1.1"
           />
+          <rect
+            x="386"
+            y="229"
+            width="136"
+            height="36"
+            fill="#faf8f3"
+            stroke="#1a1a1a"
+            strokeOpacity="0.12"
+            strokeWidth="1"
+          />
           <text
-            x="366"
+            x="394"
             y="244"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="12"
@@ -434,28 +464,38 @@ export function BuyerScaleupFigure() {
             100k: AI Search
           </text>
           <text
-            x="366"
+            x="394"
             y="259"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="11"
             fill="#1a1a1a"
-            fillOpacity="0.6"
+            fillOpacity="0.65"
           >
             ~1 eight-hour workday
           </text>
 
-          {/* STAIRCASE CALLOUT 3: 2026 (408, 181) */}
+          {/* STAIRCASE CALLOUT 3: 2026 (434, 181) — overlaps cleanly across plot border */}
           <line
-            x1="415"
+            x1="441"
             y1="184"
-            x2="426"
+            x2="452"
             y2="190"
             stroke="#1a1a1a"
-            strokeOpacity="0.45"
+            strokeOpacity="0.5"
             strokeWidth="1.2"
           />
+          <rect
+            x="452"
+            y="180"
+            width="224"
+            height="37"
+            fill="#faf8f3"
+            stroke="#1a1a1a"
+            strokeOpacity="0.24"
+            strokeWidth="1.1"
+          />
           <text
-            x="431"
+            x="460"
             y="195"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="12.5"
@@ -465,7 +505,7 @@ export function BuyerScaleupFigure() {
             1M: Muse, Instinct &amp; Dots (today)
           </text>
           <text
-            x="431"
+            x="460"
             y="210"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="11"
@@ -475,18 +515,28 @@ export function BuyerScaleupFigure() {
             ~2 full workweeks of reading
           </text>
 
-          {/* STAIRCASE CALLOUT 4: 2027 (472, 132) */}
+          {/* STAIRCASE CALLOUT 4: 2027 (500, 132) — overlaps cleanly across plot border */}
           <line
-            x1="478"
+            x1="506"
             y1="135"
-            x2="489"
+            x2="518"
             y2="141"
             stroke="#c03015"
-            strokeOpacity="0.45"
+            strokeOpacity="0.5"
             strokeWidth="1.1"
           />
+          <rect
+            x="518"
+            y="131"
+            width="156"
+            height="36"
+            fill="#faf8f3"
+            stroke="#c03015"
+            strokeOpacity="0.22"
+            strokeWidth="1"
+          />
           <text
-            x="494"
+            x="526"
             y="146"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="12"
@@ -496,28 +546,38 @@ export function BuyerScaleupFigure() {
             10M: Deep agent audit
           </text>
           <text
-            x="494"
+            x="526"
             y="161"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="11"
             fill="#c03015"
-            fillOpacity="0.8"
+            fillOpacity="0.82"
           >
             ~5 months of reading
           </text>
 
-          {/* STAIRCASE CALLOUT 5: 2028 (536, 83) */}
+          {/* STAIRCASE CALLOUT 5: 2028 (566, 83) — overlaps cleanly across plot border */}
           <line
-            x1="542"
+            x1="572"
             y1="86"
-            x2="553"
+            x2="584"
             y2="92"
             stroke="#c03015"
-            strokeOpacity="0.45"
+            strokeOpacity="0.5"
             strokeWidth="1.1"
           />
+          <rect
+            x="584"
+            y="82"
+            width="166"
+            height="36"
+            fill="#faf8f3"
+            stroke="#c03015"
+            strokeOpacity="0.22"
+            strokeWidth="1"
+          />
           <text
-            x="558"
+            x="592"
             y="97"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="12"
@@ -527,29 +587,39 @@ export function BuyerScaleupFigure() {
             100M: Multi-agent sweep
           </text>
           <text
-            x="558"
+            x="592"
             y="112"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="11"
             fill="#c03015"
-            fillOpacity="0.8"
+            fillOpacity="0.82"
           >
             ~4 human work-years
           </text>
 
-          {/* STAIRCASE CALLOUT 6: 2029 (600, 34) */}
+          {/* STAIRCASE CALLOUT 6: 2029 (632, 34) */}
           <line
-            x1="607"
+            x1="639"
             y1="38"
-            x2="618"
+            x2="652"
             y2="44"
             stroke="#c03015"
-            strokeOpacity="0.55"
+            strokeOpacity="0.6"
             strokeWidth="1.2"
           />
+          <rect
+            x="652"
+            y="33"
+            width="182"
+            height="37"
+            fill="#faf8f3"
+            stroke="#c03015"
+            strokeOpacity="0.32"
+            strokeWidth="1.1"
+          />
           <text
-            x="623"
-            y="49"
+            x="660"
+            y="48"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="12.5"
             fontWeight="600"
@@ -558,8 +628,8 @@ export function BuyerScaleupFigure() {
             1B: Superdiligence
           </text>
           <text
-            x="623"
-            y="64"
+            x="660"
+            y="63"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="11"
             fill="#c03015"
