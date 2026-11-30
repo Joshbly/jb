@@ -179,12 +179,6 @@ export function BuyerScaleupFigure() {
           Superdiligence (1B, ~40 work-years, a full career).
         </span>
         <svg viewBox="0 0 840 368" className="block h-auto w-full select-none" aria-hidden="true">
-          <defs>
-            <clipPath id="buyer-scaleup-plot-clip">
-              <rect x="78" y="34" width="746" height="294" />
-            </clipPath>
-          </defs>
-
           {/* Wide plot box: x=78..824 (width 746), y=34..328 (height 294, 6 OOMs = 49px/OOM) */}
           {/* Y levels: 1B=34, 100M=83, 10M=132, 1M=181, 100k=230, 10k=279, 1k=328 */}
           <rect
@@ -329,11 +323,6 @@ export function BuyerScaleupFigure() {
             <text x="600" y="349" fill="#c03015" fillOpacity="1" fontWeight="700">
               2029
             </text>
-          </g>
-
-          {/* Strictly clipped uncertainty fan (zero bleed above top frame!) */}
-          <g clipPath="url(#buyer-scaleup-plot-clip)">
-            <polygon points="408,181 580,34 600,34 600,50" fill="#c03015" fillOpacity="0.1" />
           </g>
 
           {/* Series 1: Human search plateau 1998 (114, 320) -> 2023 (216, 285) -> 2024 (280, 279) */}
@@ -584,11 +573,6 @@ export function BuyerScaleupFigure() {
       {/* Mobile compact plot + full 7-step staircase callout list */}
       <div className="space-y-4 sm:hidden">
         <svg viewBox="0 0 440 236" className="block h-auto w-full select-none" aria-hidden="true">
-          <defs>
-            <clipPath id="buyer-scaleup-mobile-clip">
-              <rect x="56" y="18" width="368" height="186" />
-            </clipPath>
-          </defs>
           <rect
             x="56"
             y="18"
@@ -653,10 +637,6 @@ export function BuyerScaleupFigure() {
             <text x="48" y="207" fillOpacity="0.6">
               1k
             </text>
-          </g>
-
-          <g clipPath="url(#buyer-scaleup-mobile-clip)">
-            <polygon points="284,111 392,18 410,18 410,32" fill="#c03015" fillOpacity="0.1" />
           </g>
 
           <path
