@@ -627,8 +627,8 @@ export function BuyerScaleupFigure() {
             2026: 1M (Today)
           </text>
           <text
-            x="398"
-            y="34"
+            x="354"
+            y="36"
             textAnchor="end"
             style={{ fontFamily: "var(--font-mono)" }}
             fontSize="10"
@@ -814,7 +814,7 @@ export function WorkYearCostFigure() {
 
             {/* Spacious point labels */}
             <g style={{ fontFamily: "var(--font-body)" }} fontSize="11" fill="#1a1a1a">
-              <text x="128" y="29" fontWeight="600" fillOpacity="0.78">
+              <text x="138" y="27" fontWeight="600" fillOpacity="0.78">
                 Human ($100k salary)
               </text>
               <text x="188" y="72" fontWeight="600">
@@ -916,9 +916,9 @@ export function BuyerSellerCrossoverFigure() {
         <svg viewBox="0 0 820 382" className="block h-auto w-full select-none" aria-hidden="true">
           {/* Top callout directly anchored to x=366 crossover */}
           <rect
-            x="226"
+            x="188"
             y="4"
-            width="280"
+            width="356"
             height="42"
             fill="#c03015"
             fillOpacity="0.06"
@@ -1061,7 +1061,7 @@ export function BuyerSellerCrossoverFigure() {
           <circle cx="366" cy="194" r="10" fill="#c03015" fillOpacity="0.2" />
           <circle cx="366" cy="194" r="5.2" fill="#c03015" />
 
-          {/* Interior label: LEFT GRAY REGION (Compression) — verified clearance above buyer line */}
+          {/* Interior label: LEFT GRAY REGION — strictly inside triangle (82,204)-(366,194)-(82,326) */}
           <text
             x="96"
             y="228"
@@ -1070,7 +1070,7 @@ export function BuyerSellerCrossoverFigure() {
             fontWeight="700"
             fill="#1a1a1a"
           >
-            COMPRESSION ERA (LEFT)
+            COMPRESSION
           </text>
           <text
             x="96"
@@ -1078,55 +1078,32 @@ export function BuyerSellerCrossoverFigure() {
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="11.5"
             fill="#1a1a1a"
-            fillOpacity="0.78"
+            fillOpacity="0.75"
           >
-            Human reads ~3 pages (&lt;1% of site)
-          </text>
-          <text
-            x="96"
-            y="259"
-            style={{ fontFamily: "var(--font-body)" }}
-            fontSize="11"
-            fontStyle="italic"
-            fill="#1a1a1a"
-            fillOpacity="0.65"
-          >
-            Boil pitch into a 5-word headline
+            &lt;1% of site read
           </text>
 
-          {/* Interior label: RIGHT ORANGE REGION (Superdiligence) — verified clearance between y_buyer and y_seller */}
+          {/* Interior label: RIGHT ORANGE REGION — strictly inside triangle (366,194)-(622,62)-(622,184) */}
           <text
-            x="606"
-            y="138"
+            x="608"
+            y="150"
             textAnchor="end"
             style={{ fontFamily: "var(--font-mono)" }}
             fontSize="10.5"
             fontWeight="700"
             fill="#c03015"
           >
-            SUPERDILIGENCE ERA (RIGHT)
+            SUPERDILIGENCE
           </text>
           <text
-            x="606"
-            y="154"
+            x="608"
+            y="166"
             textAnchor="end"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="11.5"
-            fill="#1a1a1a"
-            fillOpacity="0.85"
-          >
-            Agent reads 1,000x your entire site
-          </text>
-          <text
-            x="606"
-            y="169"
-            textAnchor="end"
-            style={{ fontFamily: "var(--font-body)" }}
-            fontSize="11"
-            fontStyle="italic"
             fill="#c03015"
           >
-            Feed the machine verifiable proof
+            1,000x your site
           </text>
 
           {/* RIGHT-MARGIN DIRECT LINE LABELS & 1,000x GAP BRACKET (x=632..816) */}
@@ -1347,7 +1324,7 @@ export function BuyerSellerCrossoverFigure() {
           </text>
           <text
             x="414"
-            y="84"
+            y="92"
             textAnchor="end"
             style={{ fontFamily: "var(--font-mono)" }}
             fontSize="10"
@@ -1358,7 +1335,7 @@ export function BuyerSellerCrossoverFigure() {
           </text>
           <text
             x="414"
-            y="124"
+            y="128"
             textAnchor="end"
             style={{ fontFamily: "var(--font-mono)" }}
             fontSize="9.5"
@@ -1386,27 +1363,26 @@ export function BuyerSellerCrossoverFigure() {
             </text>
           </g>
         </svg>
+      </div>
 
-        <div className="grid gap-3">
-          <div className="border border-foreground/20 bg-foreground/[0.04] p-3.5">
-            <p className="font-mono text-xs font-bold uppercase tracking-wider text-foreground">
-              Gray region (left): Compression
-            </p>
-            <p className="mt-1 font-body text-sm text-foreground/75">
-              Human reads ~1,000 words (&lt;1% of your ~1M-token website). Marketing boils
-              everything into a 5-word headline.
-            </p>
-          </div>
-          <div className="border-2 border-accent bg-accent/[0.05] p-3.5">
-            <p className="font-mono text-xs font-bold uppercase tracking-wider text-accent">
-              Orange region (right): Superdiligence (1,000x gap)
-            </p>
-            <p className="mt-1 font-body text-sm text-foreground/85">
-              Late 2026 agents cross parity with your entire site; by 2029, buyer agents bring 1B
-              tokens (1,000x your site) and read critics &amp; competitor docs when specs are
-              missing.
-            </p>
-          </div>
+      <div className="mt-4 grid gap-3 sm:grid-cols-2 sm:gap-4">
+        <div className="border border-foreground/20 bg-foreground/[0.04] p-4">
+          <p className="font-mono text-xs font-bold uppercase tracking-wider text-foreground">
+            Gray region (left): Compression
+          </p>
+          <p className="mt-1 font-body text-sm leading-relaxed text-foreground/75">
+            Human reads ~1,000 words (&lt;1% of your ~1M-token website). Marketing meant boiling
+            everything into a 5-word headline.
+          </p>
+        </div>
+        <div className="border border-accent/60 bg-accent/[0.05] p-4">
+          <p className="font-mono text-xs font-bold uppercase tracking-wider text-accent">
+            Orange region (right): Superdiligence
+          </p>
+          <p className="mt-1 font-body text-sm leading-relaxed text-foreground/85">
+            Late 2026 agents cross parity with your entire site; by 2029, buyer agents bring 1B
+            tokens (1,000x your site) and read critics &amp; competitor docs when specs are missing.
+          </p>
         </div>
       </div>
     </B2aFigure>
@@ -1678,8 +1654,8 @@ export function ModeCollapseDomainsFigure() {
               strokeDasharray="4,3"
             />
             <text
-              x="146"
-              y="98"
+              x="156"
+              y="88"
               style={{ fontFamily: "var(--font-body)" }}
               fontSize="11"
               fill="#1a1a1a"
