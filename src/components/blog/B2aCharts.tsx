@@ -151,155 +151,150 @@ export function BuyerScaleupFigure() {
   return (
     <B2aFigure
       title="Scaleup of buyer compute per purchase"
-      subtitle="Twenty-five years of human search (1998–2023) versus personal agents scaling 10x per year into superdiligence"
-      source="Note: Logarithmic token scale (1 OOM = 10x). Human search plateaued near 10,000 tokens; personal agents add roughly one order of magnitude per year."
+      subtitle="Twenty-five years of human search (1998–2023) vs. personal agents adding ~1 OOM (10x) per year"
+      source="Note: 1 OOM = 10x more information processed per purchase; agents add ~1 OOM/yr past the human ceiling (logarithmic token scale)."
     >
       <div className="mb-5 flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs uppercase tracking-wider text-foreground/75">
         <span className="flex items-center gap-2">
-          <span className="h-0.5 w-5 bg-foreground/55" aria-hidden="true" />
+          <span className="h-2.5 w-2.5 bg-foreground/50" aria-hidden="true" />
           Human search (1998–2023)
         </span>
         <span className="flex items-center gap-2">
-          <span className="h-0.5 w-5 bg-accent" aria-hidden="true" />
-          Observed agents (2024–2026)
+          <span className="h-2.5 w-2.5 bg-foreground" aria-hidden="true" />
+          Agents observed (2024–2026)
         </span>
         <span className="flex items-center gap-2">
-          <span className="w-5 border-t-2 border-dashed border-accent" aria-hidden="true" />
-          Superdiligence trajectory (+1 OOM/yr)
+          <span className="h-2.5 w-2.5 bg-accent" aria-hidden="true" />
+          Trajectory to 2029 (+1 OOM/yr)
         </span>
       </div>
 
-      {/* Desktop & tablet annotated plot with direct on-canvas callouts */}
+      {/* Desktop & tablet staircase plot with callouts at every point */}
       <div className="hidden sm:block">
         <span className="sr-only">
-          Logarithmic chart of buyer tokens per purchase: 1,000 to 10,000 tokens during the
-          1998–2023 human search era, 100,000 tokens in 2025 early AI search, 1,000,000 tokens in
-          late 2026 personal agents (2 full workweeks), and 1,000,000,000 tokens by 2029 buyer
-          swarms (40 human work-years, or superdiligence).
+          Logarithmic chart of buyer tokens per purchase: Human ceiling (1k to 10k, 5 minutes to 1
+          hour), 2024 Early chat + links (10k, ~50 minutes), 2025 AI Search (100k, ~1 eight-hour
+          workday), 2026 Muse, Instinct and Dots today (1M, ~2 full workweeks), 2027 Deep agent
+          audit (10M, ~5 months), 2028 Multi-agent sweep (100M, ~4 human work-years), and 2029
+          Superdiligence (1B, ~40 work-years, a full career).
         </span>
-        <svg viewBox="0 0 820 364" className="block h-auto w-full select-none" aria-hidden="true">
-          {/* Plot box: x=84..648 (width 564), y=28..304 (height 276, 6 OOMs = 46px/OOM) */}
+        <svg viewBox="0 0 840 368" className="block h-auto w-full select-none" aria-hidden="true">
+          <defs>
+            <clipPath id="buyer-scaleup-plot-clip">
+              <rect x="78" y="34" width="746" height="294" />
+            </clipPath>
+          </defs>
+
+          {/* Wide plot box: x=78..824 (width 746), y=34..328 (height 294, 6 OOMs = 49px/OOM) */}
+          {/* Y levels: 1B=34, 100M=83, 10M=132, 1M=181, 100k=230, 10k=279, 1k=328 */}
           <rect
-            x="84"
-            y="28"
-            width="564"
-            height="276"
+            x="78"
+            y="34"
+            width="746"
+            height="294"
             fill="#1a1a1a"
-            fillOpacity="0.02"
+            fillOpacity="0.018"
             stroke="#1a1a1a"
             strokeOpacity="0.28"
             strokeWidth="1"
           />
 
-          {/* Horizontal OOM gridlines: 1B=28, 100M=74, 10M=120, 1M=166, 100k=212, 10k=258, 1k=304 */}
-          {[74, 120, 166, 212, 258].map((yPos) => (
+          {[83, 132, 181, 230, 279].map((yPos) => (
             <line
               key={yPos}
-              x1="84"
+              x1="78"
               y1={yPos}
-              x2="648"
+              x2="824"
               y2={yPos}
               stroke="#1a1a1a"
-              strokeOpacity="0.1"
+              strokeOpacity="0.09"
               strokeWidth="1"
             />
           ))}
 
-          {/* Axis break // between 1998 (x=116) and 2023 (x=228) at x=170 */}
-          <rect x="166" y="300" width="10" height="8" fill="#f2f0e9" />
+          {/* Axis break // between 1998 (x=114) and 2023 (x=216) at x=164 */}
+          <rect x="160" y="324" width="10" height="8" fill="#f2f0e9" />
           <line
-            x1="164"
-            y1="309"
-            x2="170"
-            y2="299"
+            x1="158"
+            y1="333"
+            x2="164"
+            y2="323"
             stroke="#1a1a1a"
-            strokeOpacity="0.55"
+            strokeOpacity="0.5"
             strokeWidth="1.3"
           />
           <line
-            x1="172"
-            y1="309"
-            x2="178"
-            y2="299"
+            x1="166"
+            y1="333"
+            x2="172"
+            y2="323"
             stroke="#1a1a1a"
-            strokeOpacity="0.55"
+            strokeOpacity="0.5"
             strokeWidth="1.3"
           />
 
-          <rect x="166" y="24" width="10" height="8" fill="#f2f0e9" />
+          <rect x="160" y="30" width="10" height="8" fill="#f2f0e9" />
           <line
-            x1="164"
-            y1="33"
-            x2="170"
-            y2="23"
+            x1="158"
+            y1="39"
+            x2="164"
+            y2="29"
             stroke="#1a1a1a"
-            strokeOpacity="0.55"
+            strokeOpacity="0.5"
             strokeWidth="1.3"
           />
           <line
-            x1="172"
-            y1="33"
-            x2="178"
-            y2="23"
+            x1="166"
+            y1="39"
+            x2="172"
+            y2="29"
             stroke="#1a1a1a"
-            strokeOpacity="0.55"
+            strokeOpacity="0.5"
             strokeWidth="1.3"
           />
 
           {/* Y-axis ticks */}
           <g
             style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="11.5"
+            fontSize="11"
             fill="#1a1a1a"
             textAnchor="end"
           >
-            <text x="72" y="32" fill="#c03015" fontWeight="700">
+            <text x="66" y="38" fill="#c03015" fontWeight="700">
               1B
             </text>
-            <text x="72" y="78" fillOpacity="0.6">
+            <text x="66" y="87" fillOpacity="0.6">
               100M
             </text>
-            <text x="72" y="124" fillOpacity="0.6">
+            <text x="66" y="136" fillOpacity="0.6">
               10M
             </text>
-            <text x="72" y="170" fill="#c03015" fontWeight="700">
+            <text x="66" y="185" fontWeight="700">
               1M
             </text>
-            <text x="72" y="216" fillOpacity="0.6">
+            <text x="66" y="234" fillOpacity="0.6">
               100k
             </text>
-            <text x="72" y="262" fillOpacity="0.6">
+            <text x="66" y="283" fillOpacity="0.6">
               10k
             </text>
-            <text x="72" y="308" fillOpacity="0.6">
+            <text x="66" y="331" fillOpacity="0.6">
               1k
             </text>
           </g>
 
           <text
-            transform="translate(16, 166) rotate(-90)"
+            transform="translate(16, 181) rotate(-90)"
             textAnchor="middle"
             style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="11"
+            fontSize="10.5"
             fill="#1a1a1a"
             fillOpacity="0.55"
           >
-            tokens processed per purchase
+            tokens per purchase
           </text>
 
-          {/* Vertical 2026 marker at x=426 */}
-          <line
-            x1="426"
-            y1="28"
-            x2="426"
-            y2="304"
-            stroke="#c03015"
-            strokeOpacity="0.35"
-            strokeWidth="1.2"
-            strokeDasharray="4,3"
-          />
-
-          {/* X-axis: 1998=116 // 2023=228, 2024=294, 2025=360, 2026=426, 2027=492, 2028=558, 2029=624 */}
+          {/* X-axis: 1998=114 // 2023=216, 2024=280, 2025=344, 2026=408, 2027=472, 2028=536, 2029=600 */}
           <g
             style={{ fontFamily: "var(--font-mono)" }}
             fontSize="11"
@@ -307,346 +302,390 @@ export function BuyerScaleupFigure() {
             fillOpacity="0.65"
             textAnchor="middle"
           >
-            <text x="116" y="326" fontWeight="700" fillOpacity="0.85">
+            <text x="114" y="349" fontWeight="700" fillOpacity="0.85">
               1998
             </text>
-            <text x="116" y="341" fontSize="10" fillOpacity="0.5">
+            <text x="114" y="363" fontSize="9.5" fillOpacity="0.5">
               (Google)
             </text>
-            <text x="228" y="326">
+            <text x="216" y="349">
               2023
             </text>
-            <text x="294" y="326">
+            <text x="280" y="349">
               2024
             </text>
-            <text x="360" y="326">
+            <text x="344" y="349">
               2025
             </text>
-            <text x="426" y="326" fill="#c03015" fillOpacity="1" fontWeight="700">
+            <text x="408" y="349" fillOpacity="1" fontWeight="700">
               2026
             </text>
-            <text x="492" y="326">
+            <text x="472" y="349">
               2027
             </text>
-            <text x="558" y="326">
+            <text x="536" y="349">
               2028
             </text>
-            <text x="624" y="326">
+            <text x="600" y="349" fill="#c03015" fillOpacity="1" fontWeight="700">
               2029
             </text>
           </g>
 
-          {/* Human search plateau 1998 (116, 298) -> 2024 (294, 258) */}
+          {/* Strictly clipped uncertainty fan (zero bleed above top frame!) */}
+          <g clipPath="url(#buyer-scaleup-plot-clip)">
+            <polygon points="408,181 580,34 600,34 600,50" fill="#c03015" fillOpacity="0.1" />
+          </g>
+
+          {/* Series 1: Human search plateau 1998 (114, 320) -> 2023 (216, 285) -> 2024 (280, 279) */}
           <path
-            d="M 116 298 C 154 274, 204 261, 294 258"
+            d="M 114 320 C 148 296, 186 286, 280 279"
             fill="none"
             stroke="#1a1a1a"
-            strokeOpacity="0.58"
-            strokeWidth="2.6"
+            strokeOpacity="0.5"
+            strokeWidth="2.5"
           />
-          <circle cx="116" cy="298" r="4" fill="#1a1a1a" fillOpacity="0.7" />
-          <circle cx="228" cy="260" r="3.5" fill="#1a1a1a" fillOpacity="0.6" />
 
-          {/* Uncertainty cone 2026 (426, 166) -> 2029 (624, 28) */}
-          <polygon points="426,166 624,28 568,28" fill="#c03015" fillOpacity="0.11" />
-          <polygon points="426,166 624,28 624,78" fill="#c03015" fillOpacity="0.11" />
+          {/* Series 2: Observed agents 2024 (280, 279) -> 2026 (408, 181) */}
+          <line x1="280" y1="279" x2="408" y2="181" stroke="#1a1a1a" strokeWidth="2.8" />
 
-          {/* Observed climb 2024 (294, 258) -> 2026 (426, 166) */}
-          <line x1="294" y1="258" x2="426" y2="166" stroke="#c03015" strokeWidth="3" />
-          {/* Trajectory 2026 (426, 166) -> 2029 (624, 28) */}
+          {/* Series 3: Trajectory 2026 (408, 181) -> 2029 (600, 34) */}
           <line
-            x1="426"
-            y1="166"
-            x2="624"
-            y2="28"
+            x1="408"
+            y1="181"
+            x2="600"
+            y2="34"
             stroke="#c03015"
-            strokeWidth="3"
+            strokeWidth="2.8"
             strokeDasharray="6,4"
           />
 
-          {/* Data nodes */}
-          <circle cx="294" cy="258" r="4" fill="#c03015" />
-          <circle cx="360" cy="212" r="4.5" fill="#c03015" />
-          <circle cx="426" cy="166" r="10" fill="#c03015" fillOpacity="0.18" />
-          <circle cx="426" cy="166" r="5.2" fill="#c03015" />
-          <circle cx="492" cy="120" r="4" fill="#c03015" />
-          <circle cx="558" cy="74" r="4" fill="#c03015" />
-          <circle cx="624" cy="28" r="5" fill="#c03015" />
+          {/* Data dots */}
+          <circle cx="114" cy="320" r="4" fill="#1a1a1a" fillOpacity="0.58" />
+          <circle cx="216" cy="285" r="4" fill="#1a1a1a" fillOpacity="0.58" />
+          <circle cx="280" cy="279" r="4.5" fill="#1a1a1a" />
+          <circle cx="344" cy="230" r="4.5" fill="#1a1a1a" />
+          <circle cx="408" cy="181" r="10" fill="#1a1a1a" fillOpacity="0.12" />
+          <circle cx="408" cy="181" r="5.5" fill="#1a1a1a" />
+          <circle cx="472" cy="132" r="4.5" fill="#c03015" />
+          <circle cx="536" cy="83" r="4.5" fill="#c03015" />
+          <circle cx="600" cy="34" r="5.5" fill="#c03015" />
 
-          {/* CALLOUT 1: 1998–2023 Human attention ceiling (anchored inside lower-left open zone above curve) */}
+          {/* CALLOUT 0: Human ceiling above left plateau */}
+          <text
+            x="98"
+            y="244"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="12"
+            fontWeight="600"
+            fill="#1a1a1a"
+            fillOpacity="0.82"
+          >
+            Human ceiling (1k–10k)
+          </text>
+          <text
+            x="98"
+            y="260"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="11"
+            fill="#1a1a1a"
+            fillOpacity="0.58"
+          >
+            5 min (&ldquo;Prime&rdquo;) to 1 hr (10 tabs)
+          </text>
+
+          {/* STAIRCASE CALLOUT 1: 2024 (280, 279) */}
           <line
-            x1="228"
-            y1="254"
-            x2="228"
-            y2="236"
+            x1="286"
+            y1="282"
+            x2="297"
+            y2="288"
             stroke="#1a1a1a"
-            strokeOpacity="0.4"
-            strokeWidth="1.2"
+            strokeOpacity="0.35"
+            strokeWidth="1.1"
           />
           <text
-            x="102"
-            y="214"
-            style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="11"
-            fontWeight="700"
-            fill="#1a1a1a"
-          >
-            1998–2023: Human ceiling (1k–10k)
-          </text>
-          <text
-            x="102"
-            y="230"
-            style={{ fontFamily: "var(--font-body)" }}
-            fontSize="12"
-            fill="#1a1a1a"
-            fillOpacity="0.7"
-          >
-            3 tabs in 5 min to 10 tabs on a Saturday
-          </text>
-
-          {/* CALLOUT 2: 2025 Early AI Search (anchored from (360, 212) up-left into open sky) */}
-          <polyline
-            points="355,207 334,142 320,142"
-            fill="none"
-            stroke="#1a1a1a"
-            strokeOpacity="0.4"
-            strokeWidth="1.2"
-          />
-          <text
-            x="102"
-            y="138"
-            style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="11"
-            fontWeight="700"
-            fill="#1a1a1a"
-          >
-            2025: Early AI Search (100k)
-          </text>
-          <text
-            x="102"
-            y="154"
-            style={{ fontFamily: "var(--font-body)" }}
-            fontSize="12"
-            fill="#1a1a1a"
-            fillOpacity="0.7"
-          >
-            8-hour workday of pages; human still buys
-          </text>
-
-          {/* CALLOUT 3: Late 2026 Personal Agents (vermilion callout card on right with leader line to (426, 166)) */}
-          <line x1="436" y1="166" x2="660" y2="166" stroke="#c03015" strokeWidth="1.4" />
-          <rect
-            x="660"
-            y="136"
-            width="156"
-            height="66"
-            fill="#c03015"
-            fillOpacity="0.06"
-            stroke="#c03015"
-            strokeWidth="1.5"
-          />
-          <text
-            x="670"
-            y="155"
-            style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="10.5"
-            fontWeight="700"
-            fill="#c03015"
-          >
-            LATE 2026 (1M)
-          </text>
-          <text
-            x="670"
-            y="172"
+            x="302"
+            y="293"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="12"
             fontWeight="600"
             fill="#1a1a1a"
           >
-            Muse, Instinct &amp; Dots
+            10k: Early chat + links
           </text>
           <text
-            x="670"
-            y="189"
+            x="302"
+            y="308"
             style={{ fontFamily: "var(--font-body)" }}
-            fontSize="11.5"
+            fontSize="11"
             fill="#1a1a1a"
-            fillOpacity="0.75"
+            fillOpacity="0.6"
           >
-            2 workweeks + wallet
+            ~50 minutes of reading
           </text>
 
-          {/* CALLOUT 4: 2029 Superdiligence (callout on top-right anchored directly to (624, 28)) */}
-          <line x1="631" y1="28" x2="660" y2="28" stroke="#c03015" strokeWidth="1.4" />
+          {/* STAIRCASE CALLOUT 2: 2025 (344, 230) */}
+          <line
+            x1="350"
+            y1="233"
+            x2="361"
+            y2="239"
+            stroke="#1a1a1a"
+            strokeOpacity="0.35"
+            strokeWidth="1.1"
+          />
           <text
-            x="666"
-            y="26"
-            style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="11"
-            fontWeight="700"
-            fill="#c03015"
+            x="366"
+            y="244"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="12"
+            fontWeight="600"
+            fill="#1a1a1a"
           >
-            2029: 1B TOKENS
+            100k: AI Search
           </text>
           <text
-            x="666"
-            y="43"
+            x="366"
+            y="259"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="11"
+            fill="#1a1a1a"
+            fillOpacity="0.6"
+          >
+            ~1 eight-hour workday
+          </text>
+
+          {/* STAIRCASE CALLOUT 3: 2026 (408, 181) */}
+          <line
+            x1="415"
+            y1="184"
+            x2="426"
+            y2="190"
+            stroke="#1a1a1a"
+            strokeOpacity="0.45"
+            strokeWidth="1.2"
+          />
+          <text
+            x="431"
+            y="195"
             style={{ fontFamily: "var(--font-body)" }}
             fontSize="12.5"
             fontWeight="600"
             fill="#1a1a1a"
           >
-            Superdiligence
+            1M: Muse, Instinct &amp; Dots (today)
           </text>
           <text
-            x="666"
-            y="59"
+            x="431"
+            y="210"
             style={{ fontFamily: "var(--font-body)" }}
-            fontSize="11.5"
+            fontSize="11"
             fill="#1a1a1a"
-            fillOpacity="0.75"
+            fillOpacity="0.72"
           >
-            40 work-years of reading
+            ~2 full workweeks of reading
+          </text>
+
+          {/* STAIRCASE CALLOUT 4: 2027 (472, 132) */}
+          <line
+            x1="478"
+            y1="135"
+            x2="489"
+            y2="141"
+            stroke="#c03015"
+            strokeOpacity="0.45"
+            strokeWidth="1.1"
+          />
+          <text
+            x="494"
+            y="146"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="12"
+            fontWeight="600"
+            fill="#c03015"
+          >
+            10M: Deep agent audit
+          </text>
+          <text
+            x="494"
+            y="161"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="11"
+            fill="#c03015"
+            fillOpacity="0.8"
+          >
+            ~5 months of reading
+          </text>
+
+          {/* STAIRCASE CALLOUT 5: 2028 (536, 83) */}
+          <line
+            x1="542"
+            y1="86"
+            x2="553"
+            y2="92"
+            stroke="#c03015"
+            strokeOpacity="0.45"
+            strokeWidth="1.1"
+          />
+          <text
+            x="558"
+            y="97"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="12"
+            fontWeight="600"
+            fill="#c03015"
+          >
+            100M: Multi-agent sweep
+          </text>
+          <text
+            x="558"
+            y="112"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="11"
+            fill="#c03015"
+            fillOpacity="0.8"
+          >
+            ~4 human work-years
+          </text>
+
+          {/* STAIRCASE CALLOUT 6: 2029 (600, 34) */}
+          <line
+            x1="607"
+            y1="38"
+            x2="618"
+            y2="44"
+            stroke="#c03015"
+            strokeOpacity="0.55"
+            strokeWidth="1.2"
+          />
+          <text
+            x="623"
+            y="49"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="12.5"
+            fontWeight="600"
+            fill="#c03015"
+          >
+            1B: Superdiligence
+          </text>
+          <text
+            x="623"
+            y="64"
+            style={{ fontFamily: "var(--font-body)" }}
+            fontSize="11"
+            fill="#c03015"
+            fillOpacity="0.85"
+          >
+            ~40 work-years (a full career)
           </text>
         </svg>
       </div>
 
-      {/* Mobile compact plot + stacked milestone callouts so text stays crisp at 390px */}
-      <div className="space-y-5 sm:hidden">
-        <svg viewBox="0 0 440 248" className="block h-auto w-full select-none" aria-hidden="true">
+      {/* Mobile compact plot + full 7-step staircase callout list */}
+      <div className="space-y-4 sm:hidden">
+        <svg viewBox="0 0 440 236" className="block h-auto w-full select-none" aria-hidden="true">
+          <defs>
+            <clipPath id="buyer-scaleup-mobile-clip">
+              <rect x="56" y="18" width="368" height="186" />
+            </clipPath>
+          </defs>
           <rect
-            x="60"
-            y="20"
-            width="364"
+            x="56"
+            y="18"
+            width="368"
             height="186"
             fill="#1a1a1a"
-            fillOpacity="0.02"
+            fillOpacity="0.018"
             stroke="#1a1a1a"
             strokeOpacity="0.28"
             strokeWidth="1"
           />
-          {[51, 82, 113, 144, 175].map((yPos) => (
+          {[49, 80, 111, 142, 173].map((yPos) => (
             <line
               key={yPos}
-              x1="60"
+              x1="56"
               y1={yPos}
               x2="424"
               y2={yPos}
               stroke="#1a1a1a"
-              strokeOpacity="0.1"
+              strokeOpacity="0.09"
               strokeWidth="1"
             />
           ))}
-          <rect x="112" y="202" width="8" height="8" fill="#f2f0e9" />
+          <rect x="108" y="200" width="8" height="8" fill="#f2f0e9" />
           <line
-            x1="110"
-            y1="210"
-            x2="115"
-            y2="201"
+            x1="106"
+            y1="208"
+            x2="111"
+            y2="199"
             stroke="#1a1a1a"
-            strokeOpacity="0.55"
+            strokeOpacity="0.5"
             strokeWidth="1.2"
           />
           <line
-            x1="117"
-            y1="210"
-            x2="122"
-            y2="201"
+            x1="113"
+            y1="208"
+            x2="118"
+            y2="199"
             stroke="#1a1a1a"
-            strokeOpacity="0.55"
+            strokeOpacity="0.5"
             strokeWidth="1.2"
           />
 
           <g
             style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="10.5"
+            fontSize="10"
             fill="#1a1a1a"
             textAnchor="end"
           >
-            <text x="52" y="24" fill="#c03015" fontWeight="700">
+            <text x="48" y="22" fill="#c03015" fontWeight="700">
               1B
             </text>
-            <text x="52" y="86" fillOpacity="0.6">
+            <text x="48" y="84" fillOpacity="0.6">
               10M
             </text>
-            <text x="52" y="117" fill="#c03015" fontWeight="700">
+            <text x="48" y="115" fontWeight="700">
               1M
             </text>
-            <text x="52" y="179" fillOpacity="0.6">
+            <text x="48" y="177" fillOpacity="0.6">
               10k
             </text>
-            <text x="52" y="209" fillOpacity="0.6">
+            <text x="48" y="207" fillOpacity="0.6">
               1k
             </text>
           </g>
 
-          <line
-            x1="286"
-            y1="20"
-            x2="286"
-            y2="206"
-            stroke="#c03015"
-            strokeOpacity="0.35"
-            strokeDasharray="4,3"
-          />
+          <g clipPath="url(#buyer-scaleup-mobile-clip)">
+            <polygon points="284,111 392,18 410,18 410,32" fill="#c03015" fillOpacity="0.1" />
+          </g>
+
           <path
-            d="M 80 200 C 108 184, 144 177, 200 175"
+            d="M 76 198 C 104 182, 140 175, 198 173"
             fill="none"
             stroke="#1a1a1a"
-            strokeOpacity="0.58"
-            strokeWidth="2.4"
+            strokeOpacity="0.5"
+            strokeWidth="2.3"
           />
-          <polygon points="286,113 410,20 374,20" fill="#c03015" fillOpacity="0.11" />
-          <polygon points="286,113 410,20 410,54" fill="#c03015" fillOpacity="0.11" />
-          <line x1="200" y1="175" x2="286" y2="113" stroke="#c03015" strokeWidth="2.6" />
+          <line x1="198" y1="173" x2="284" y2="111" stroke="#1a1a1a" strokeWidth="2.6" />
           <line
-            x1="286"
-            y1="113"
+            x1="284"
+            y1="111"
             x2="410"
-            y2="20"
+            y2="18"
             stroke="#c03015"
             strokeWidth="2.6"
             strokeDasharray="5,4"
           />
 
-          <circle cx="80" cy="200" r="3.5" fill="#1a1a1a" fillOpacity="0.7" />
-          <circle cx="243" cy="144" r="3.8" fill="#c03015" />
-          <circle cx="286" cy="113" r="8" fill="#c03015" fillOpacity="0.18" />
-          <circle cx="286" cy="113" r="4.5" fill="#c03015" />
-          <circle cx="410" cy="20" r="4.5" fill="#c03015" />
-
-          <text
-            x="276"
-            y="103"
-            textAnchor="end"
-            style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="10"
-            fontWeight="700"
-            fill="#c03015"
-          >
-            2026: 1M (Today)
-          </text>
-          <text
-            x="354"
-            y="36"
-            textAnchor="end"
-            style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="10"
-            fontWeight="700"
-            fill="#c03015"
-          >
-            2029: Superdiligence (1B)
-          </text>
-          <text
-            x="82"
-            y="166"
-            style={{ fontFamily: "var(--font-mono)" }}
-            fontSize="10"
-            fill="#1a1a1a"
-            fillOpacity="0.7"
-          >
-            Human ceiling (~10k)
-          </text>
+          <circle cx="76" cy="198" r="3.5" fill="#1a1a1a" fillOpacity="0.58" />
+          <circle cx="152" cy="176" r="3.5" fill="#1a1a1a" fillOpacity="0.58" />
+          <circle cx="198" cy="173" r="3.8" fill="#1a1a1a" />
+          <circle cx="241" cy="142" r="3.8" fill="#1a1a1a" />
+          <circle cx="284" cy="111" r="8" fill="#1a1a1a" fillOpacity="0.12" />
+          <circle cx="284" cy="111" r="4.5" fill="#1a1a1a" />
+          <circle cx="326" cy="80" r="3.8" fill="#c03015" />
+          <circle cx="368" cy="49" r="3.8" fill="#c03015" />
+          <circle cx="410" cy="18" r="4.5" fill="#c03015" />
 
           <g
             style={{ fontFamily: "var(--font-mono)" }}
@@ -655,55 +694,53 @@ export function BuyerScaleupFigure() {
             fillOpacity="0.65"
             textAnchor="middle"
           >
-            <text x="80" y="226">
+            <text x="76" y="224">
               1998
             </text>
-            <text x="156" y="226">
+            <text x="152" y="224">
               2023
             </text>
-            <text x="286" y="226" fill="#c03015" fillOpacity="1" fontWeight="700">
+            <text x="284" y="224" fillOpacity="1" fontWeight="700">
               2026
             </text>
-            <text x="406" y="226">
+            <text x="406" y="224" fill="#c03015" fillOpacity="1" fontWeight="700">
               2029
             </text>
           </g>
         </svg>
 
-        <div className="grid gap-3 border-t border-foreground/15 pt-4">
-          <div className="border-l-2 border-foreground/35 pl-3.5">
-            <p className="font-mono text-xs font-bold text-foreground/80">
-              1998–2023: Human on Google (1k–10k tokens)
-            </p>
-            <p className="font-body text-sm text-foreground/65">
-              3 tabs in 5 minutes to 10 tabs on a Saturday
-            </p>
-          </div>
-          <div className="border-l-2 border-foreground/55 pl-3.5">
-            <p className="font-mono text-xs font-bold text-foreground">
-              2025: Early AI Search (100k tokens)
-            </p>
-            <p className="font-body text-sm text-foreground/65">
-              ChatGPT reads an 8-hour workday of pages; human still buys
-            </p>
-          </div>
-          <div className="border-2 border-accent bg-accent/[0.05] p-3.5">
-            <p className="font-mono text-xs font-bold uppercase tracking-wider text-accent">
-              Late 2026: Muse, Instinct &amp; Dots (1M tokens — we are here)
-            </p>
-            <p className="mt-0.5 font-body text-sm text-foreground/85">
-              2 full workweeks of human-equivalent effort, plus a wallet
-            </p>
-          </div>
-          <div className="border-l-2 border-accent pl-3.5">
-            <p className="font-mono text-xs font-bold text-accent">
-              2029: Superdiligence (1B tokens)
-            </p>
-            <p className="font-body text-sm text-foreground/75">
-              Buyer swarms put 40 human work-years of reading behind a purchase
-            </p>
-          </div>
-        </div>
+        <ol className="grid gap-2.5 border-t border-foreground/15 pt-4 font-body text-sm">
+          <li className="flex justify-between gap-3 text-foreground/70">
+            <span className="font-semibold text-foreground/85">1998–2023: Human ceiling</span>
+            <span className="font-mono text-xs text-foreground/55">1k–10k (5 min to 1 hr)</span>
+          </li>
+          <li className="flex justify-between gap-3">
+            <span className="font-semibold text-foreground">2024: Early chat + links</span>
+            <span className="font-mono text-xs text-foreground/60">10k (~50 min)</span>
+          </li>
+          <li className="flex justify-between gap-3">
+            <span className="font-semibold text-foreground">2025: AI Search</span>
+            <span className="font-mono text-xs text-foreground/60">100k (~1 workday)</span>
+          </li>
+          <li className="flex justify-between gap-3 border-y border-foreground/20 py-1.5">
+            <span className="font-semibold text-foreground">
+              2026: Muse, Instinct &amp; Dots (today)
+            </span>
+            <span className="font-mono text-xs font-bold text-foreground">1M (~2 workweeks)</span>
+          </li>
+          <li className="flex justify-between gap-3 text-accent">
+            <span className="font-semibold">2027: Deep agent audit</span>
+            <span className="font-mono text-xs">10M (~5 months)</span>
+          </li>
+          <li className="flex justify-between gap-3 text-accent">
+            <span className="font-semibold">2028: Multi-agent sweep</span>
+            <span className="font-mono text-xs">100M (~4 work-years)</span>
+          </li>
+          <li className="flex justify-between gap-3 text-accent">
+            <span className="font-semibold">2029: Superdiligence</span>
+            <span className="font-mono text-xs font-bold">1B (~40 work-years)</span>
+          </li>
+        </ol>
       </div>
     </B2aFigure>
   );
