@@ -9,6 +9,7 @@ import {
   writtenWorks,
 } from "@/content/media";
 import { methodologyFaqs, sageLessonUrl, sagePhases } from "@/content/methodology";
+import type { Post } from "@/content/posts";
 import { type ResearchArticle, researchArticles } from "@/content/research";
 import { site } from "@/content/site";
 
@@ -99,6 +100,40 @@ export function researchArticleJsonLd(study: ResearchArticle) {
   };
 }
 
+export function blogPostJsonLd(post: Post) {
+  const postUrl = `${site.url}/blog/${post.slug}`;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${postUrl}#article`,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": postUrl,
+    },
+    headline: post.title,
+    description: post.description,
+    datePublished: post.date,
+    dateModified: post.date,
+    image: `${site.url}${post.image}`,
+    author: {
+      "@type": "Person",
+      "@id": `${site.url}/#identity`,
+      name: site.name,
+    },
+    publisher: {
+      "@type": "Person",
+      "@id": `${site.url}/#identity`,
+      name: site.name,
+    },
+    about: [
+      { "@type": "Thing", name: "Business-to-Agent Marketing" },
+      { "@type": "Thing", name: "Answer Engine Optimization" },
+      { "@type": "Thing", name: "AI agents" },
+    ],
+  };
+}
+
 export const profilePageJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
@@ -107,6 +142,7 @@ export const profilePageJsonLd = {
   name: `About ${site.name}`,
   description: site.bio,
   significantLink: [
+    `${site.url}/blog/b2a-marketing`,
     `${site.url}/research`,
     `${site.url}/research/findings`,
     `${site.url}/research/what-is-answer-engine-optimization`,

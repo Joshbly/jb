@@ -61,7 +61,23 @@ export function Hero() {
               include the samples and limitations I can share publicly.
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 font-mono text-xs uppercase tracking-widest">
+            <Link
+              href="/blog/b2a-marketing"
+              className="group mt-8 block max-w-xl border-l-2 border-accent bg-foreground/[0.03] py-3.5 pr-4 pl-5 transition-colors hover:bg-foreground/[0.06]"
+            >
+              <span className="block font-mono text-[11px] uppercase tracking-widest text-foreground/50">
+                Nov 30, 2026 · 17 min
+              </span>
+              <span className="mt-1 block font-display text-2xl font-normal italic leading-snug text-foreground transition-colors group-hover:text-accent">
+                B2A Marketing →
+              </span>
+              <span className="mt-1 block font-body text-sm leading-relaxed text-foreground/75 sm:text-base">
+                A new category of marketing is forming directly in front of B2B and B2C, and it is
+                going to become larger than both of them.
+              </span>
+            </Link>
+
+            <div className="mt-7 flex flex-wrap gap-x-8 gap-y-3 font-mono text-xs uppercase tracking-widest">
               {HERO_LINKS.map((link) => (
                 <Link
                   key={link.href}

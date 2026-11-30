@@ -113,11 +113,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.8,
     })),
+    {
+      url: `${site.url}/blog`,
+      lastModified: latestPostDate,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
     ...posts.map((p) => ({
       url: `${site.url}/blog/${p.slug}`,
       lastModified: new Date(p.date),
       changeFrequency: "monthly" as const,
-      priority: 0.8,
+      priority: 0.95,
     })),
   ];
 }

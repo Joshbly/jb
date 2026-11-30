@@ -42,6 +42,16 @@ export function ResearchCredentials() {
         </Reveal>
         <Reveal index={0}>
           <ArchiveEntry
+            sourceDetail="17 min"
+            date="2026-11-30"
+            dateLabel="Nov 30, 2026"
+            title="B2A Marketing"
+            href="/blog/b2a-marketing"
+            description="By 2029, the majority of considered purchases, across both consumer retail and B2B software, will happen without a human ever visiting your website, reading a review, or looking at a checkout screen."
+          />
+        </Reveal>
+        <Reveal index={1}>
+          <ArchiveEntry
             sourceDetail="12 min"
             date="2026-09-02"
             dateLabel="Sep 2, 2026"
@@ -51,7 +61,7 @@ export function ResearchCredentials() {
           />
         </Reveal>
         {selectedStudies.map((study, index) => (
-          <Reveal key={study.slug} index={index + 1}>
+          <Reveal key={study.slug} index={index + 2}>
             <ArchiveEntry
               sourceDetail={study.readTime}
               date={study.date}

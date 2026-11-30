@@ -1,4 +1,5 @@
 import type { ComponentType } from "react";
+import * as b2aMarketing from "./posts/b2a-marketing";
 
 export type PostMeta = {
   slug: string;
@@ -14,16 +15,17 @@ export type Post = PostMeta & {
   Body: ComponentType;
 };
 
-// Empty until the future-of-marketing article is ready — import new posts from ./posts/ here.
-const modules: readonly { meta: PostMeta; default: ComponentType }[] = [];
+const modules: readonly { meta: PostMeta; default: ComponentType }[] = [b2aMarketing];
 
 export const posts: readonly Post[] = modules
-  .map((m) => ({ ...m.meta, Body: m.default }))
-  .sort((a, b) => b.date.localeCompare(a.date));
+  .map((postModule) => ({ ...postModule.meta, Body: postModule.default }))
+  .sort((firstPost, secondPost) => secondPost.date.localeCompare(firstPost.date));
 
-export const postBySlug: Record<string, Post> = Object.fromEntries(posts.map((p) => [p.slug, p]));
+export const postBySlug: Record<string, Post> = Object.fromEntries(
+  posts.map((post) => [post.slug, post]),
+);
 
 export const latestPostDate =
   posts.length > 0
-    ? new Date(Math.max(...posts.map((p) => new Date(p.date).getTime())))
+    ? new Date(Math.max(...posts.map((post) => new Date(post.date).getTime())))
     : new Date(0);

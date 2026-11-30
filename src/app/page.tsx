@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { RevealRunner } from "@/components/shared/RevealRunner";
+import { B2aFeature } from "@/components/ui/B2aFeature";
 import { Hero } from "@/components/ui/Hero";
 import { Inquiry } from "@/components/ui/Inquiry";
 import { Proof } from "@/components/ui/Proof";
@@ -21,6 +22,7 @@ export default function Home() {
       <RevealRunner />
       <main>
         <Hero />
+        <B2aFeature />
         <ResearchCredentials />
         <SageFeature />
         <Proof />

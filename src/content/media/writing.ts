@@ -2,6 +2,17 @@ import type { WrittenWork } from "./types";
 
 export const writtenWorks: readonly WrittenWork[] = [
   {
+    id: "b2a-marketing",
+    date: "2026-11-30",
+    title: "B2A Marketing",
+    outlet: "JoshBlyskal.com",
+    kind: "article",
+    href: "/blog/b2a-marketing",
+    summary:
+      "By 2029, the majority of considered purchases, across both consumer retail and B2B software, will happen without a human ever visiting your website, reading a review, or looking at a checkout screen.",
+    featuredOnHome: true,
+  },
+  {
     id: "how-to-measure-ai-visibility",
     date: "2026-09-02",
     title: "How I measure AI visibility",

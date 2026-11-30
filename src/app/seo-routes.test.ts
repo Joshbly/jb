@@ -10,6 +10,7 @@ describe("indexable route inventory", () => {
   const urls = sitemapEntries.map((entry) => entry.url);
 
   test("keeps intended authority pages in the sitemap", () => {
+    expect(urls).toContain(`${site.url}/blog/b2a-marketing`);
     expect(urls).toContain(`${site.url}/speaking`);
     expect(urls).toContain(`${site.url}/research/reddit-ai-search-data`);
     expect(urls).toContain(`${site.url}/research/how-to-measure-ai-visibility`);

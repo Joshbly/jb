@@ -92,10 +92,14 @@ export default function ResearchIndexPage() {
         </header>
 
         <Section layout="narrow">
-          <SectionHeader
-            title="Latest research"
-            eyebrow="1 study"
-            className="mb-8 [&>h2]:text-3xl sm:[&>h2]:text-4xl"
+          <SectionHeader title="Latest" className="mb-8 [&>h2]:text-3xl sm:[&>h2]:text-4xl" />
+          <ArchiveEntry
+            sourceDetail="17 min"
+            date="2026-11-30"
+            dateLabel="Nov 30, 2026"
+            title="B2A Marketing"
+            href="/blog/b2a-marketing"
+            description="By 2029, the majority of considered purchases, across both consumer retail and B2B software, will happen without a human ever visiting your website, reading a review, or looking at a checkout screen."
           />
           <ArchiveEntry
             sourceDetail={latestStudy.readTime}
