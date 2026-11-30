@@ -17,7 +17,7 @@ export default async function OpenGraphImage({ params }: Props) {
   const post = postBySlug[slug];
   const title = post?.title ?? site.name;
   const subtitle = post?.excerpt ?? site.description;
-  const dateLabel = post ? `${formatDate(post.date)} · ${post.readTime} read` : site.tagline;
+  const dateLabel = post ? `${formatDate(post.date)}, ${post.readTime} read` : site.tagline;
 
   return new ImageResponse(
     <div
@@ -93,7 +93,7 @@ export default async function OpenGraphImage({ params }: Props) {
           textTransform: "uppercase",
         }}
       >
-        <span>{site.name} · Head of Insights at Profound</span>
+        <span>{site.name}, Head of Insights at Profound</span>
         <span style={{ color: "#c03015" }}>joshblyskal.com/blog/{slug}</span>
       </div>
     </div>,

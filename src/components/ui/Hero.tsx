@@ -66,7 +66,7 @@ export function Hero() {
               className="group mt-8 block max-w-xl border-l-2 border-accent bg-foreground/[0.03] py-3.5 pr-4 pl-5 transition-colors hover:bg-foreground/[0.06]"
             >
               <span className="block font-mono text-[11px] uppercase tracking-widest text-foreground/50">
-                Nov 30, 2026 · 17 min
+                Nov 30, 2026, 17 min read
               </span>
               <span className="mt-1 block font-display text-2xl font-normal italic leading-snug text-foreground transition-colors group-hover:text-accent">
                 B2A Marketing →

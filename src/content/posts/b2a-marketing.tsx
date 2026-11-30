@@ -49,9 +49,9 @@ export default function B2aMarketingPost() {
       </p>
       <p>
         Around the same week, an invite-only San Francisco startup called Instinct, with no public
-        app and nothing to use except a phone number you text on iMessage, quietly crossed $1
-        billion in annualized purchase volume. Forty percent of the people invited handed that phone
-        number a credit card inside three weeks.
+        app and nothing to use except a phone number you text, quietly crossed $1 billion in
+        annualized purchase volume. Forty percent of the people invited handed that phone number a
+        credit card within three weeks.
       </p>
       <p>
         Two days ago, on Black Friday, agentic spending on Stripe doubled in a single week. One out
@@ -84,10 +84,10 @@ export default function B2aMarketingPost() {
         procurement officer working on their behalf for pennies.
       </p>
       <p>
-        That does not require believing in some far-fetched concept of the future. It only requires
-        counting the orders of magnitude, and understanding one plain fact about human nature: once
-        an agent books your first flight or orders materials for a job site without making a
-        mistake, doing the legwork yourself immediately feels like doing manual labor.
+        You don&rsquo;t have to believe in some far-fetched concept of the future. You only have to
+        count the orders of magnitude (OOMs), and understand one simple fact about human nature:
+        once an agent books your first flight or orders materials for a job site without making a
+        mistake, doing that same legwork yourself feels like doing manual labor.
       </p>
       <p>
         Barely anyone in marketing is pricing this in. Almost every CMO I talk to is still imagining
@@ -104,7 +104,7 @@ export default function B2aMarketingPost() {
         <strong>B2A, or business-to-agent marketing.</strong>
       </p>
 
-      <h2 className={H2_CLASS}>Counting the OOMs of the Buyer</h2>
+      <h2 className={H2_CLASS}>Counting the OOMs of the Buyer: From Search to Superdiligence</h2>
       <p>For the last hundred years, modern commerce has been an asymmetric fight.</p>
       <p>
         On the seller&apos;s side of the counter sat billion-dollar budgets, pricing PhDs, ad
@@ -153,33 +153,40 @@ export default function B2aMarketingPost() {
           comparing ten tabs before buying a laptop.
         </li>
         <li>
-          <strong>2025 (~100,000 tokens - Early AI Search):</strong> ChatGPT runs a search behind
-          your prompt, reads the equivalent of an eight-hour workday of pages in seconds, and hands
-          you a tidy synthesis, but you still do the buying yourself.
+          <strong>2025 (~100,000 tokens - Early AI Search):</strong> ChatGPT scrapes the web, reads
+          the equivalent of an eight-hour workday of pages in seconds, and hands you a tidy
+          synthesis, but you still do the buying yourself.
         </li>
         <li>
           <strong>Late 2026 (~1,000,000 tokens - Early Personal Agents):</strong> Muse, Instinct,
           Claude Duet, Grok Bot, and OpenAI&apos;s Dots show up with persistent cloud computers and
           tokenized Visa and Shop Pay wallets (Shopify alone wired 400 million wallets into agents
           on October 28). You text <em>&quot;get me a carry-on under $300&quot;</em> from an Uber,
-          and the agent puts two full workweeks of human-equivalent reading behind the errand before
-          queueing up payment.
+          and the agent can put two full workweeks of human-equivalent effort behind your question,
+          and it can actually buy the thing if you let it.
         </li>
         <li>
           <strong>2029 (~1,000,000,000 tokens - Buyer Swarms):</strong> Three more steps up the line
           puts <strong>a billion tokens</strong> behind a considered purchase, roughly{" "}
-          <strong>forty human work-years</strong> (a career&apos;s worth) of reading.
+          <strong>forty human work-years</strong> (a career&apos;s worth) of reading. This is what I
+          have started calling superdiligence.
         </li>
       </ul>
       <p>
         You almost have to laugh at that last number. Getting forty work-years of scrutiny finished
-        in a single summer in the real world would mean hiring a hundred serious, diligent German
+        in a quarter in the real world would mean hiring a hundred serious, diligent German
         engineers and paying them millions of dollars just to inspect a $60 blender, a $400 washing
-        machine, or a $15,000 used car. Nobody in history ever shopped like that.
+        machine, or a $15,000 used car. Nobody in history ever shopped like that. Just as AI is
+        moving past human-level intelligence into superintelligence, buying is about to move past
+        human research into <em>superdiligence</em>.
       </p>
       <p>
-        Why is the ordinary buyer about to have that much compute at their fingertips anyway?{" "}
-        <strong>Because the cost of diligence is falling through the floor.</strong>
+        The invention of superdiligence is the marketing equivalent of the invention of the atomic
+        bomb.
+      </p>
+      <p>
+        Why will an ordinary shopper be able to run superdiligence on almost any purchase?{" "}
+        <strong>Because the cost of that diligence is falling toward zero ($0)</strong>:
       </p>
 
       <WorkYearCostFigure />
@@ -197,18 +204,18 @@ export default function B2aMarketingPost() {
         </li>
         <li>
           By 2029, the cost will be about $0.02, cheap enough to be worth running on every purchase
-          you make.
+          you make. &lsquo;<strong>Superdiligence&rsquo; is possible.</strong>
         </li>
       </ul>
       <p>
         Pause and picture what a buyer agent actually does once that much diligence costs pennies.
         Before spending your money, it reads every customer review written across thirty languages,
         parses entire eighty-page warranty PDFs, checks public repair and service-call logs, queries
-        live inventory and shipping fees across hundreds of stores, checks your own Gmail archive to
-        see which brands you returned two years ago, and verifies that checkout clears cleanly.
+        live inventory and shipping fees across hundreds of stores, and verifies that checkout
+        works.
       </p>
       <p>
-        And because it costs pennies, this arrives for everyone at once across ~$5 trillion of
+        And because it costs pennies, this hits every market at once, across ~$5 trillion of
         consumer e-commerce and ~$36 trillion of B2B procurement. Historically, only a Fortune 500
         purchasing department could afford to put an analyst on a $5,000 spend. Now a construction
         manager standing in sawdust on a job site has a procurement analyst in her iMessage thread
@@ -225,25 +232,25 @@ export default function B2aMarketingPost() {
 
       <p>
         <strong>
-          This is critical: almost every marketing organization in the world is built for the wrong
-          side of that crossover.
+          In 2026, marketing organizations are still built for the left side of the graph.
         </strong>{" "}
         For a century, commerce lived inside the gray region on the left, and marketing was an
-        exercise in compression: boiling a complicated product down into a five-word headline, three
-        bullets, and a hero image before a distracted person bounced in fifteen seconds. Right now,
-        in late 2026, those two lines are crossing. Within three years, the agent evaluating your
+        exercise in <em>compression</em>: boiling a complicated product down into a five-word
+        headline, three bullets, and a hero image before a distracted person bounced in fifteen
+        seconds. Right now, in late 2026, those two lines are crossing. Within three years,
+        superdiligence will take you into the orange region on the right: the agent evaluating your
         product will show up with a thousand times more reading capacity than your entire website
         contains.
       </p>
       <p>
         When a buyer agent arrives ready to audit ten thousand pages of specs, test logs,
         compatibility edge cases, repair rates, pricing rules, and live stock, and all your team
-        published was a glossy brochure page and a &quot;Book a Demo&quot; button, the agent
-        doesn&apos;t get intrigued. It treats missing information as risk and buys from whoever
-        actually published the proof.{" "}
+        published was a glossy brochure page and a &quot;Book a Demo&quot; button, the agent will
+        work around your site and spend the rest of its tokens reading your critics and your
+        competitors&apos; docs instead.{" "}
         <strong>
-          The job of marketing is flipping from compressing a pitch for a tired human to feeding an
-          insatiable machine.
+          The mandate of marketing is flipping from compressing your pitch for humans to feeding an
+          insatiable agent.
         </strong>
       </p>
 
@@ -257,8 +264,8 @@ export default function B2aMarketingPost() {
         itself, your mileage may vary) and see how an early personal agent actually behaves.
       </p>
       <p>
-        Even in this early form, four behaviors jumped right off the logs, and almost all of them
-        trace directly to how modern foundation models are trained.
+        Today&apos;s agents are still early prototypes of superdiligence, yet four behaviors already
+        jumped out to us.
       </p>
 
       <h3 className={H3_CLASS}>1. Tricks built for human psychology fail (or invert) on agents</h3>
@@ -276,7 +283,7 @@ export default function B2aMarketingPost() {
       <StoreTacticsFigure />
 
       <p>
-        Put an <em>&quot;Only 2 left!&quot;</em> scarcity badge on a product page, and an LLM
+        Put an <em>&quot;Only 2 left!&quot;</em> scarcity badge on a product page, and Instinct
         recommends you <strong>13.5x less often</strong>: without fear of missing out, low stock
         simply looks like elevated risk that its checkout call will fail on an inventory error.
       </p>
@@ -447,7 +454,7 @@ export default function B2aMarketingPost() {
           verifiable proof that stops their agent from vetoing you at the point-of-sale.
         </strong>{" "}
         Once a set of products meet the technical bar, brand and cultural fit are the only
-        tiebreaker left, provided your product survives cross-examination.
+        tiebreaker left, provided your product survives superdiligence.
       </p>
 
       <h3 className={H3_CLASS}>4. When you turn up buyer compute, middlemen evaporate</h3>
@@ -475,8 +482,8 @@ export default function B2aMarketingPost() {
       </p>
       <p>
         Give a buyer thirty seconds, and they will borrow a stranger&apos;s roundup blog; give them
-        a hundred million tokens, and they pull the raw schematics, live checkout feeds, and API
-        behavior straight from the maker.
+        superdiligence, and they pull the raw schematics, live checkout feeds, and API behavior
+        straight from the maker.
       </p>
       <p>
         Marketers are about to try gaming that shift by stuffing free &quot;clinical-sounding&quot;
@@ -574,8 +581,8 @@ export default function B2aMarketingPost() {
       </p>
       <p>
         Millions of people have already opened the door to agentic purchases, and we are about to
-        put another 1,000x of compute behind the buyer by 2029. It won&apos;t be long before almost
-        nobody shops for themselves.
+        put another 10x of compute behind the buyer in 2027, and 100x more by 2028. It won&apos;t be
+        long before almost nobody shops for themselves.
       </p>
     </div>
   );

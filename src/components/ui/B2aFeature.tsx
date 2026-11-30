@@ -27,7 +27,7 @@ export function B2aFeature() {
       <Reveal>
         <div className="lg:sticky lg:top-32">
           <p className="font-mono text-xs uppercase tracking-widest text-foreground/50">
-            Nov 30, 2026 · 17 min
+            Nov 30, 2026, 17 min read
           </p>
           <DisplayH2 className="mt-3 mb-6 md:text-5xl">
             <Link href="/blog/b2a-marketing" className="transition-colors hover:text-accent">
@@ -74,8 +74,8 @@ export function B2aFeature() {
               When Meta turned on Muse in September across just the US and Canada, more than 10
               million people set up a personal agent in six weeks. Around the same week, an
               invite-only startup called Instinct, with nothing to use except a phone number you
-              text on iMessage, quietly crossed $1 billion in annualized purchase volume. On Black
-              Friday, agentic spending on Stripe doubled in a single week.
+              text, quietly crossed $1 billion in annualized purchase volume. On Black Friday,
+              agentic spending on Stripe doubled in a single week.
             </p>
             <p>
               At Profound, we ran 1,781 live shopping tasks through Instinct across nearly three
